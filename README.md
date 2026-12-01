@@ -1,3 +1,3 @@
 # UPFF
-A universal pair-wise forcefield parameterization framework\n
+A universal pair-wise forcefield parameterization framework\
 atom-types: https://mingruizuo.github.io/UPFF/types
